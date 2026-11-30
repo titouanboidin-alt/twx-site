@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TWX – Invitation</title>
+<meta name="robots" content="noindex">
+<style>
+  :root{--bg:#0B0D10;--fg:#F4F5F6;--mut:#A5AAB2;--acc:#C6FF4D;--card:#15181D}
+  @media (prefers-color-scheme: light){:root{--bg:#F6F7F9;--fg:#111316;--mut:#4A4F57;--acc:#4E7A00;--card:#FFFFFF}}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+  main{max-width:520px;margin:0 auto;padding:56px 16px 64px;text-align:center}
+  h1{font-size:28px;margin:0 0 6px}
+  #who{color:var(--acc);overflow-wrap:anywhere}
+  p{color:var(--mut)}
+  .btn{display:inline-block;background:var(--acc);color:#0B0D10;font-weight:700;text-decoration:none;padding:14px 24px;border-radius:999px;margin:12px 0}
+  .card{background:var(--card);border-radius:16px;padding:16px;margin-top:28px;text-align:left}
+</style>
+</head>
+<body>
+<main>
+<h1><span id="who">Un ami</span> t'invite sur TWX</h1>
+<p>Ajoute-le en ami pour comparer vos semaines et grimper au classement.</p>
+<a class="btn" id="open" href="twx://ami/">Ouvrir dans TWX</a>
+<div class="card">
+<p><b>Tu n'as pas encore TWX ?</b><br>L'app est en bêta sur iPhone : demande le lien TestFlight à ton ami, installe-la, puis touche à nouveau son lien.</p>
+<p lang="en"><b>Don't have TWX yet?</b> The app is in beta on iPhone: ask your friend for the TestFlight link, install it, then tap their link again.</p>
+</div>
+</main>
+<script>
+  // The friend code comes after "?", e.g. ?Lucas%231484. Shown as text only.
+  var q=location.search.slice(1),p='';
+  try{p=decodeURIComponent(q).trim().slice(0,24)}catch(e){}
+  if(p){document.getElementById('who').textContent=p;document.getElementById('open').href='twx://ami/'+encodeURIComponent(p)}
+</script>
+</body>
+</html>
