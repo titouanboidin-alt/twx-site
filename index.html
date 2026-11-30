@@ -5,34 +5,46 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TWX – Assistance</title>
 <style>
-  :root{--bg:#0B0D10;--fg:#F4F5F6;--mut:#A5AAB2;--acc:#C6FF4D}
-  @media (prefers-color-scheme: light){:root{--bg:#F6F7F9;--fg:#111316;--mut:#4A4F57;--acc:#4E7A00}}
+  :root{--bg:#0B0D10;--fg:#F4F5F6;--mut:#A5AAB2;--acc:#C6FF4D;--card:#15181D}
+  @media (prefers-color-scheme: light){:root{--bg:#F6F7F9;--fg:#111316;--mut:#4A4F57;--acc:#4E7A00;--card:#FFFFFF}}
   body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
   main{max-width:720px;margin:0 auto;padding:40px 16px 64px}
-  h1{font-size:28px;margin:0 0 4px}
+  h1{font-size:32px;margin:0}
+  .sub{color:var(--mut);margin:4px 0 24px}
   h2{font-size:19px;margin:32px 0 6px;color:var(--acc)}
   p,li{color:var(--mut)}
   a{color:var(--acc)}
+  details{background:var(--card);border-radius:14px;padding:12px 16px;margin:8px 0}
+  summary{cursor:pointer;color:var(--fg);font-weight:600}
+  .btn{display:inline-block;background:var(--acc);color:#0B0D10;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:999px;margin-top:8px}
 </style>
 </head>
 <body>
 <main>
-<h1>TWX – Assistance</h1>
-<p>Chrono d’intervalles, carnet de musculation et suivi nutrition pour iPhone et Apple Watch.</p>
+<h1>TWX</h1>
+<p class="sub">Chrono, muscu et nutrition · <span lang="en">Workout timer, gym &amp; nutrition</span></p>
 
-<h2>Nous contacter</h2>
-<p>Une question, un bug, une idée ? Écris-nous à <a href="mailto:twx.sport@gmail.com">twx.sport@gmail.com</a>. Nous répondons en général sous 48 heures.</p>
+<h2>Contact</h2>
+<p>Un bug, une question, une idée ? Écris-moi, je réponds en général sous 48 h. Indique ton modèle d'iPhone et ta version d'iOS si c'est un bug.</p>
+<p lang="en">A bug, a question, an idea? Email me, I usually answer within 48 hours.</p>
+<a class="btn" href="mailto:twx.sport@gmail.com?subject=TWX">twx.sport@gmail.com</a>
 
 <h2>Questions fréquentes</h2>
-<ul>
-  <li><b>Faut-il un compte ?</b> Non. Tes données restent sur ton iPhone.</li>
-  <li><b>Les bips s’arrêtent écran verrouillé ?</b> Vérifie que le volume n’est pas coupé et que les notifications de TWX sont autorisées dans Réglages.</li>
-  <li><b>Sauvegarder mes données ?</b> Profil, Sauvegarde : exporte un fichier. Une sauvegarde automatique est aussi gardée sur l’iPhone.</li>
-  <li><b>Effacer mes données ?</b> Profil, « Effacer toutes mes données ».</li>
-</ul>
+<details><summary>Je n'entends plus les bips quand l'écran est verrouillé</summary>
+<p>Vérifie que le son de l'iPhone n'est pas coupé et que le volume est monté. Dans TWX, Profil, Chrono, mets « Audio » sur « Écran verrouillé ». Vérifie aussi que le mode Concentration n'empêche pas le son.</p></details>
+<details><summary>Où sont mes données ? Faut-il un compte ?</summary>
+<p>Il n'y a pas de compte. Tout reste sur ton iPhone, avec une sauvegarde automatique. Pour changer d'iPhone, exporte tes données (Profil, Données et sauvegarde), puis importe le fichier sur le nouvel iPhone.</p></details>
+<details><summary>Comment relier TWX à Apple Santé ?</summary>
+<p>Profil, Données et sauvegarde, Apple Santé, puis accepte les autorisations. Pour les modifier ensuite : app Santé, Partage, Apps, TWX.</p></details>
+<details><summary>TWX a changé ma charge ou mes répétitions</summary>
+<p>TWX propose des suggestions de charge mais ne change rien sans ton accord : une question s'affiche toujours avant. Si ce n'est pas le cas, écris-moi, c'est un bug.</p></details>
+<details><summary>Un aliment n'est pas trouvé au scan</summary>
+<p>Les aliments viennent d'Open Food Facts, une base ouverte. Tu peux ajouter l'aliment à la main dans TWX, ou l'ajouter sur openfoodfacts.org pour tout le monde.</p></details>
+<details><summary>Comment effacer toutes mes données ?</summary>
+<p>Profil, Données et sauvegarde, « Effacer toutes mes données ». C'est définitif : exporte d'abord si tu veux garder une copie.</p></details>
 
 <h2>Confidentialité</h2>
-<p>Lire la <a href="confidentialite.html">politique de confidentialité</a>.</p>
+<p><a href="confidentialite.html">Politique de confidentialité</a> · <a href="privacy.html" lang="en">Privacy Policy</a></p>
 </main>
 </body>
 </html>
